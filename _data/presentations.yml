@@ -1,0 +1,42 @@
+# Add new presentations above the other entries from the same year (newest first).
+# Years are sorted automatically; keep the within-year order newest first.
+# Resume, the full list, the total count, and year links all use this file.
+
+- year: 2026
+  conference: "29th Workshop on Information-based Induction Sciences (IBIS2026)"
+  title: "How Many Stages of Adaptive Measurement Selection Are Needed? Assessment Using Dynamic Programming and Confidence Intervals for Performance Differences"
+
+- year: 2026
+  conference: "SCEJ 91st Annual Meeting"
+  title: "Zero-Shot Quality Prediction for New Material–Process Combinations"
+
+- year: 2025
+  conference: "28th Workshop on Information-based Induction Sciences (IBIS2025)"
+  title: "Sequential KDE-Guided Zero-Shot Regression: Predicting Unobserved Conditions across Two Domain Axes"
+
+- year: 2025
+  conference: "PSE Japan 2025"
+  title: "Modeling Research from Kyoto and Its Future"
+
+- year: 2024
+  conference: "ESCAPE34–PSE24"
+  title: "Formulation-Independent Pharmaceutical Dry Granulation Model via a Gray-Box Approach"
+
+- year: 2023
+  conference: "The 143rd Annual Meeting of the Pharmaceutical Society of Japan"
+  title: "Formulation-Independent Estimation of Ribbon Density in the Roller Compaction Process Using a Gray-Box Model"
+
+- year: 2017
+  conference: "The 7th CSJ Chemistry Festa 2017"
+  title: "Design of Freeze-Dried Liposomes Using Alkyl Sulfobetaines"
+
+- year: 2017
+  conference: "The 68th Divisional Meeting on Colloid and Interface Chemistry"
+  title: "Effects of Alkyl Sulfobetaines on the Phospholipid Bilayer Structure of Freeze-Dried Liposomes"
+
+- year: 2016
+  conference: "The 67th Divisional Meeting on Colloid and Interface Chemistry"
+  title: "Lyoprotective Effects of Alkyl Sulfobetaines on Liposomes: Effect of Hydrocarbon Chain Length"
+
+- year: 2016
+  conference: "The 33rd SPSJ Chiba Regional Activity Young Researchers Seminar"

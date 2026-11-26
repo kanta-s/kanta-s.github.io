@@ -1,0 +1,34 @@
+---
+layout: default
+title: Conference Presentations
+nav: resume
+description: Conference presentations by Kanta Sato, listed by year.
+---
+<main class="page-frame resume-page presentations-page">
+  <p class="back-link"><a href="{{ '/resume/' | relative_url }}#presentations-title">Back to Resume</a></p>
+  <h1>Conference Presentations</h1>
+  <p class="page-subtitle">Kanta Sato · {{ site.data.presentations.size }} presentations</p>
+
+  {% assign presentation_years = site.data.presentations | group_by: "year" | sort: "name" | reverse %}
+  <nav class="presentation-years" aria-label="Presentation years">
+    <span class="presentation-years-label">Browse by year</span>
+    <ul>
+      {% for year in presentation_years %}
+        <li><a href="#year-{{ year.name }}">{{ year.name }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+
+  {% for year in presentation_years %}
+    <section class="resume-section presentation-year" aria-labelledby="year-{{ year.name }}">
+      <h2 id="year-{{ year.name }}">{{ year.name }} <span class="presentation-year-count">{{ year.items.size }} {% if year.items.size == 1 %}presentation{% else %}presentations{% endif %}</span></h2>
+      <div class="resume-list">
+        {% for presentation in year.items %}
+          {% include presentation-entry.html presentation=presentation show_year=false %}
+        {% endfor %}
+      </div>
+    </section>
+  {% endfor %}
+
+  <p class="presentations-more"><a class="presentations-link" href="{{ '/resume/' | relative_url }}#presentations-title">Back to Resume</a></p>
+</main>

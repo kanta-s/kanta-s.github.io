@@ -84,77 +84,19 @@ description: Education, experience, awards, memberships, conference presentation
 
   <section class="resume-section" aria-labelledby="presentations-title">
     <h2 id="presentations-title">Conference Presentations <span aria-hidden="true">🎤</span></h2>
+    {% assign presentation_years = site.data.presentations | group_by: "year" | sort: "name" | reverse %}
+    {% assign ordered_presentations = "" | split: "" %}
+    {% for year in presentation_years %}
+      {% assign ordered_presentations = ordered_presentations | concat: year.items %}
+    {% endfor %}
+    {% assign recent_presentations = ordered_presentations | slice: 0, 3 %}
+    <p class="presentations-note">{{ recent_presentations.size }} most recent presentations</p>
     <div class="resume-list">
-      <article class="resume-entry">
-        <header class="resume-entry-header">
-          <h3>29th Workshop on Information-based Induction Sciences (IBIS2026)</h3>
-          <p class="resume-date">2026</p>
-        </header>
-        <p class="resume-position">How Many Stages of Adaptive Measurement Selection Are Needed? Assessment Using Dynamic Programming and Confidence Intervals for Performance Differences</p>
-      </article>
-      <article class="resume-entry">
-        <header class="resume-entry-header">
-          <h3>SCEJ 91st Annual Meeting</h3>
-          <p class="resume-date">2026</p>
-        </header>
-        <p class="resume-position">Zero-Shot Quality Prediction for New Material–Process Combinations</p>
-      </article>
-      <article class="resume-entry">
-        <header class="resume-entry-header">
-          <h3>28th Workshop on Information-based Induction Sciences (IBIS2025)</h3>
-          <p class="resume-date">2025</p>
-        </header>
-        <p class="resume-position">Sequential KDE-Guided Zero-Shot Regression: Predicting Unobserved Conditions across Two Domain Axes</p>
-      </article>
-      <article class="resume-entry">
-        <header class="resume-entry-header">
-          <h3>PSE Japan 2025</h3>
-          <p class="resume-date">2025</p>
-        </header>
-        <p class="resume-position">Modeling Research from Kyoto and Its Future</p>
-      </article>
-      <article class="resume-entry">
-        <header class="resume-entry-header">
-          <h3>ESCAPE34–PSE24</h3>
-          <p class="resume-date">2024</p>
-        </header>
-        <p class="resume-position">Formulation-Independent Pharmaceutical Dry Granulation Model via a Gray-Box Approach</p>
-      </article>
-      <article class="resume-entry">
-        <header class="resume-entry-header">
-          <h3>The 143rd Annual Meeting of the Pharmaceutical Society of Japan</h3>
-          <p class="resume-date">2023</p>
-        </header>
-        <p class="resume-position">Formulation-Independent Estimation of Ribbon Density in the Roller Compaction Process Using a Gray-Box Model</p>
-      </article>
-      <article class="resume-entry">
-        <header class="resume-entry-header">
-          <h3>The 7th CSJ Chemistry Festa 2017</h3>
-          <p class="resume-date">2017</p>
-        </header>
-        <p class="resume-position">Design of Freeze-Dried Liposomes Using Alkyl Sulfobetaines</p>
-      </article>
-      <article class="resume-entry">
-        <header class="resume-entry-header">
-          <h3>The 68th Divisional Meeting on Colloid and Interface Chemistry</h3>
-          <p class="resume-date">2017</p>
-        </header>
-        <p class="resume-position">Effects of Alkyl Sulfobetaines on the Phospholipid Bilayer Structure of Freeze-Dried Liposomes</p>
-      </article>
-      <article class="resume-entry">
-        <header class="resume-entry-header">
-          <h3>The 67th Divisional Meeting on Colloid and Interface Chemistry</h3>
-          <p class="resume-date">2016</p>
-        </header>
-        <p class="resume-position">Lyoprotective Effects of Alkyl Sulfobetaines on Liposomes: Effect of Hydrocarbon Chain Length</p>
-      </article>
-      <article class="resume-entry">
-        <header class="resume-entry-header">
-          <h3>The 33rd SPSJ Chiba Regional Activity Young Researchers Seminar</h3>
-          <p class="resume-date">2016</p>
-        </header>
-      </article>
+      {% for presentation in recent_presentations %}
+        {% include presentation-entry.html presentation=presentation show_year=true %}
+      {% endfor %}
     </div>
+    <p class="presentations-more"><a class="presentations-link" href="{{ '/presentations/' | relative_url }}">View all presentations ({{ site.data.presentations.size }})</a></p>
   </section>
 
   <section class="resume-section" aria-labelledby="interests-title">

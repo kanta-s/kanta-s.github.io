@@ -27,7 +27,7 @@
           </a>
           <nav class="main-nav" aria-label="Main navigation">
             <a href="{{ '/' | relative_url }}"{% if page.nav == 'home' %} aria-current="page"{% endif %}>Home</a>
-            <a href="{{ '/resume/' | relative_url }}"{% if page.nav == 'resume' %} aria-current="page"{% endif %}>Resume</a>
+            <a href="{{ '/resume/' | relative_url }}"{% if page.nav == 'resume' %} aria-current="{% if page.url == '/resume/' %}page{% else %}location{% endif %}"{% endif %}>Resume</a>
             <a href="{{ '/blog/' | relative_url }}"{% if page.nav == 'blog' or page.layout == 'post' %} aria-current="page"{% endif %}>Blog</a>
           </nav>
         </div>
