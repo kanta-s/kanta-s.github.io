@@ -21,7 +21,7 @@ Edit `_data/presentations.yml` to add or update a presentation. Both pages are g
 
 Place each new presentation above the other entries from the same year. The order within a year follows the data file because the existing records specify years rather than exact dates. A new year is sorted automatically, regardless of its position in the file.
 
-Each entry has a four-digit `year` and a `conference`. Add `title` when the presentation title is available. Keep text in quotes when it contains punctuation such as a colon.
+Each entry has a four-digit `year` and a `conference`. Add `title` when the presentation title is available. An optional `detail` line can give the presentation format, acceptance status, date, and location. Keep text in quotes when it contains punctuation such as a colon.
 
 Commit the data change to `main` to rebuild GitHub Pages. No separate edits to either page or the displayed counts are needed.
 

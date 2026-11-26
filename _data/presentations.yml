@@ -3,6 +3,11 @@
 # Resume, the full list, the total count, and year links all use this file.
 
 - year: 2026
+  conference: "AI for Science Workshop at NeurIPS 2026"
+  title: "BranchReplay: Certifying the Minimum Feedback Depth for Adaptive Measurement Plans"
+  detail: "Accepted for poster presentation · December 12, 2026 · Sydney, Australia"
+
+- year: 2026
   conference: "29th Workshop on Information-based Induction Sciences (IBIS2026)"
   title: "How Many Stages of Adaptive Measurement Selection Are Needed? Assessment Using Dynamic Programming and Confidence Intervals for Performance Differences"
 

@@ -4,4 +4,5 @@
     {% if include.show_year %}<p class="resume-date"><time datetime="{{ include.presentation.year }}">{{ include.presentation.year }}</time></p>{% endif %}
   </header>
   {% if include.presentation.title %}<p class="resume-position">{{ include.presentation.title | escape }}</p>{% endif %}
+  {% if include.presentation.detail %}<p class="resume-detail">{{ include.presentation.detail | escape }}</p>{% endif %}
 </article>
