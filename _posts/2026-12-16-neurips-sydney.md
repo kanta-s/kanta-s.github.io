@@ -1,9 +1,8 @@
-
 ---
 layout: post
 title: "NeurIPS 2026 シドニー参加記"
 date: 2026-12-16 09:00:00 +0900
-permalink: /blog/2026/neurips-sydney/
+permalink: /2026/12/16/neurips-sydney/
 description: "3都市に約3万人が集まったNeurIPS。シドニーで聞いた講演や、表データの予測、物理シミュレーション、AIによる仮説の検証をめぐる研究を紹介します。"
 lang: ja
 ---
