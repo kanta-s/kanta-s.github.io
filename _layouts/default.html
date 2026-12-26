@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="{{ page.description | default: site.description | escape }}">
     <meta name="theme-color" content="#ffffff">
-    {% capture document_title %}{% if page.nav == 'home' %}{{ site.title }}（佐藤 堪太） | Pharmaceutical formulation research{% else %}{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}{% endif %}{% endcapture %}
+    {% capture document_title %}{% if page.nav == 'home' %}{{ site.title }}（佐藤堪太） | Pharmaceutical formulation research{% else %}{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}{% endif %}{% endcapture %}
     <title>{{ document_title | strip | escape }}</title>
     <link rel="canonical" href="{{ page.url | absolute_url }}">
     <meta property="og:title" content="{{ document_title | strip | escape }}">
@@ -15,6 +15,28 @@
     <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
     {% if page.nav == 'home' %}
+      <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": {{ '/' | absolute_url | jsonify }},
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Kanta Sato",
+          "givenName": "Kanta",
+          "familyName": "Sato",
+          "alternateName": ["佐藤堪太", "佐藤 堪太", "さとうかんた", "Sato Kanta"],
+          "jobTitle": "Pharmaceutical formulation researcher",
+          "image": {{ '/assets/img/profile.jpeg' | absolute_url | jsonify }},
+          "sameAs": [
+            {{ site.profile.orcid | jsonify }},
+            {{ site.profile.google_scholar | jsonify }},
+            {{ site.profile.github | jsonify }},
+            {{ site.profile.linkedin | jsonify }}
+          ]
+        }
+      }
+      </script>
       <script src="{{ '/assets/js/profile-links.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
     {% endif %}
   </head>

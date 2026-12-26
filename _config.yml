@@ -13,6 +13,9 @@ profile:
   twitter: "https://x.com/k_ak_ak_ak"
   booklog: "https://booklog.jp/users/kantasato"
 
+plugins:
+  - jekyll-sitemap
+
 exclude:
   - README.md
   - BLOG_GUIDE.md
